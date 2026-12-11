@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "title": "The Walking Dead",
+  "kind": "tv",
+  "year": 2010,
+  "ids": {"tvdb": 153021, "tmdb": 1402, "imdb": "tt1520211"},
+  "season": 4,
+  "episode": 14,
+  "releases": [
+    {"runtime": 2786.784, "codec": "eac3", "channels": 6, "detect": 7, "added": "2026-12-11", "hits": [
+      [150.08, 150.28, "shitter", "strong", "", [0.067, 0.237]]
+    ]}
+  ]
+}
