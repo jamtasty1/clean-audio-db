@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "title": "The Walking Dead",
+  "kind": "tv",
+  "year": 2010,
+  "ids": {"tvdb": 153021, "tmdb": 1402, "imdb": "tt1520211"},
+  "season": 5,
+  "episode": 10,
+  "releases": [
+    {"runtime": 2576.574, "codec": "eac3", "channels": 6, "detect": 7, "added": "2026-12-11", "hits": [
+      [209.8, 210.36, "Shit.", "strong", "", [-0.443, 0.36]],
+      [467.48, 468.01, "shit.", "strong", "", [0.08, 0.25]],
+      [532.43, 532.68, "pissed", "strong", "", [-0.078, 0.213]],
+      [1669.94, 1670.2, "God.", "mild", "", [0.08, 0.2]],
+      [1679.44, 1679.82, "God.", "mild", "", [-0.262, 0.249]]
+    ]}
+  ]
+}
